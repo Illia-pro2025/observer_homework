@@ -1,0 +1,14 @@
+.image{
+    width: 200px;
+    height: 100px;
+}
+ul{
+    margin: 0 auto;
+    margin-top: 800px;
+    width: 700px;
+    gap: 15px;
+    display: flex;
+    
+    flex-wrap: wrap;
+    list-style: none;
+}
